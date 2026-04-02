@@ -59,9 +59,9 @@ function App() {
       <main>
         <Hero onOpenResume={() => setIsResumeModalOpen(true)} />
         <About />
-        <Projects />
-        <Skills />
         <Education />
+        <Skills />
+        <Projects />
         <Achievements />
         <Contact />
       </main>
